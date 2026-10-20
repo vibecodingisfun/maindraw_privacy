@@ -79,6 +79,15 @@
       <strong>Subscription status.</strong> Active subscription status comes from Apple StoreKit on your
       device. Apple processes payments; we do not receive your payment card number.
     </li>
+    <li>
+      <strong>Calendar exports.</strong> On the Accounts tab you can write a player’s upcoming tournaments
+      to a calendar you pick. To do that, MainDraw stores that calendar’s identifier, the identifiers of
+      events it wrote, and the dates of the last export, per player. Any later update searches only those
+      saved date ranges in your calendars for the events MainDraw wrote. The search stays on the device.
+      MainDraw does not transmit or store calendar events off the device; the events themselves stay in the
+      calendar account you picked. Sharing a <code>.ics</code> file writes a temporary file on the device
+      until the share sheet finishes.
+    </li>
   </ul>
   <p class="note">
     You can clear WebKit website data for the app (or delete the app) to remove local session cookies and
