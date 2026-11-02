@@ -4,7 +4,7 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Privacy Policy — MainDraw</title>
-  <meta name="description" content="Privacy Policy for the MainDraw iOS app.">
+  <meta name="description" content="Privacy Policy for the MainDraw app on iPhone and Android.">
   <style>
     :root { color-scheme: light dark; }
     body {
@@ -32,22 +32,25 @@
 </head>
 <body>
   <h1>Privacy Policy for MainDraw</h1>
-  <p class="meta">Last updated: September 10, 2026</p>
+  <p class="meta">Last updated: November 2, 2026 · iPhone and Android</p>
 
   <p>
-    MainDraw (“we,” “our,” or “the app”) is an unofficial iOS tool that helps you open USTA tournament
-    player lists and look up National Ranking and UTR information using <strong>your own</strong> USTA and
-    Universal Tennis sessions. MainDraw is <strong>not affiliated with, endorsed by, or sponsored by
-    USTA or Universal Tennis</strong>.
+    MainDraw (“we,” “our,” or “the app”) is an unofficial tool that helps you open USTA tournament
+    player lists, look up National Ranking and UTR information, and keep match notes, using
+    <strong>your own</strong> USTA and Universal Tennis sessions. MainDraw is
+    <strong>not affiliated with, endorsed by, or sponsored by USTA or Universal Tennis</strong>.
+    The same privacy page covers the iPhone app and the Android app. Where the two differ, the
+    section says so.
   </p>
 
   <h2>1. Summary</h2>
   <ul>
-    <li>MainDraw does <strong>not</strong> operate its own user accounts or backend that stores your profile.</li>
-    <li>MainDraw does <strong>not</strong> embed analytics, advertising, or tracking SDKs.</li>
-    <li>Session cookies for USTA and UTR stay on your device in WebKit.</li>
-    <li>Subscriptions and payments are handled by Apple.</li>
+    <li>MainDraw does <strong>not</strong> operate its own user accounts or a server that stores your profile.</li>
+    <li>MainDraw does <strong>not</strong> embed analytics, advertising, or tracking SDKs, and does not sell data.</li>
+    <li>Session cookies for USTA and UTR stay on your device.</li>
+    <li>On iPhone, subscriptions and payments are handled by Apple. On Android, they are handled by Google Play.</li>
     <li>Live Look Up contacts third-party services directly from your device.</li>
+    <li>Match records, notes, bookmarks, and settings stay on the device.</li>
   </ul>
 
   <h2>2. Information MainDraw does not collect</h2>
@@ -57,96 +60,160 @@
     <li>No MainDraw email/password account</li>
     <li>No analytics or advertising identifiers collected by us</li>
     <li>No crash-reporting SDK that uploads device data to us</li>
-    <li>No contact list, photos, microphone, or precise location access</li>
+    <li>No contact list, photos, or precise location</li>
+    <li>The iPhone app does not use the microphone</li>
   </ul>
 
   <h2>3. Data stored on your device</h2>
   <ul>
     <li>
-      <strong>WebKit cookies and web storage.</strong> When you sign in to USTA or Universal Tennis inside
-      the in-app browser, those sites may set session cookies on your device. MainDraw uses those cookies
-      only on-device to call Look Up features you start. We do not upload them to a MainDraw server.
+      <strong>Sign-in cookies and web storage.</strong> When you sign in to USTA or Universal Tennis inside
+      the in-app browser, those sites may set session cookies on your device (WebKit on iPhone, the system
+      WebView on Android). MainDraw uses those cookies only on-device to call Look Up features you start.
+      We do not upload them to a MainDraw server.
     </li>
     <li>
-      <strong>Bookmarks and preferences.</strong> Tournament page bookmarks, the first-launch disclaimer
-      acknowledgment, and similar settings are stored locally (for example UserDefaults).
+      <strong>Bookmarks, match records, and preferences.</strong> Tournament bookmarks, scorecards, notes,
+      the first-launch disclaimer acknowledgment, and similar settings are stored locally.
     </li>
     <li>
-      <strong>Trial timing.</strong> The 30-day Look Up trial start may be stored in the Keychain and/or
-      derived from Apple’s App Transaction so reinstalling does not always reset the trial.
+      <strong>Trial timing on iPhone.</strong> The 30-day Look Up trial start may be stored in the Keychain
+      and/or derived from Apple’s App Transaction so reinstalling does not always reset the trial.
     </li>
     <li>
-      <strong>Subscription status.</strong> Active subscription status comes from Apple StoreKit on your
-      device. Apple processes payments; we do not receive your payment card number.
+      <strong>Trial timing on Android.</strong> The 7-day trial start is one timestamp saved with Google
+      Block Store, tied to the Google account on the phone, so reinstalling does not always reset the trial.
+      It is not a name, a cookie, or a match record. A different Google account on the same phone gets its
+      own trial start.
     </li>
     <li>
-      <strong>Calendar exports.</strong> On the Accounts tab you can write a player’s upcoming tournaments
-      to a calendar you pick. To do that, MainDraw stores that calendar’s identifier, the identifiers of
-      events it wrote, and the dates of the last export, per player. Any later update searches only those
-      saved date ranges in your calendars for the events MainDraw wrote. The search stays on the device.
-      MainDraw does not transmit or store calendar events off the device; the events themselves stay in the
-      calendar account you picked. Sharing a <code>.ics</code> file writes a temporary file on the device
-      until the share sheet finishes.
+      <strong>Subscription status.</strong> On iPhone this comes from Apple StoreKit. On Android it comes
+      from Google Play Billing. We see which products are active. We do not receive your payment card number.
+    </li>
+    <li>
+      <strong>Calendar.</strong> Sync to Phone can write a player’s upcoming tournaments to a calendar you
+      pick. MainDraw stores that calendar’s identifier, the identifiers of events it wrote, and the dates of
+      the last export, per player, on the device. Later updates look only for events MainDraw wrote.
+      MainDraw does not upload calendar data. Sharing a <code>.ics</code> file writes a temporary file on
+      the device until sharing finishes. On iPhone, that temporary file is used by the share sheet.
     </li>
   </ul>
   <p class="note">
-    You can clear WebKit website data for the app (or delete the app) to remove local session cookies and
-    many local preferences. Subscriptions are managed in your Apple ID settings and are not deleted by
-    uninstalling alone.
+    On Android, app data is excluded from Google cloud backup and from device-to-device transfer
+    (<code>allowBackup</code> is off). Uninstalling the app removes the on-device data. It does not cancel
+    a Google Play or App Store subscription, and it does not by itself remove the Block Store trial
+    timestamp from the Google account backup.
+  </p>
+  <p class="note">
+    On iPhone, you can clear WebKit website data for the app (or delete the app) to remove local session
+    cookies and many local preferences. Subscriptions are managed in your Apple ID settings and are not
+    deleted by uninstalling alone.
   </p>
 
-  <h2>4. Network activity and third parties</h2>
-  <p>
-    When you use <strong>live</strong> (non-demo) features, the app may:
-  </p>
+  <h2>4. Android permissions</h2>
+  <p>Each of these is optional. The app still opens if you deny it. None of them run for advertising.</p>
+  <ul>
+    <li>
+      <strong>Approximate location.</strong> Asked once, when you start a new scorecard, to attach local
+      weather. The app sends latitude and longitude to <code>api.open-meteo.com</code> and may ask Android’s
+      location service for a place name. MainDraw does not keep a location trail. The match record may keep
+      the weather text and place name. Precise location and background location are not requested. If you
+      deny location, the match is saved without weather.
+    </li>
+    <li>
+      <strong>Microphone.</strong> Used only while you tap the microphone button to dictate a note.
+      Recognition uses Android’s speech recognizer. MainDraw stores the resulting text on the device and
+      does not record, store, or upload the audio itself. The speech provider chosen by the phone (for
+      example Google) may receive the audio under that provider’s policy.
+    </li>
+    <li>
+      <strong>Calendar.</strong> Used by Sync to Phone, described above. MainDraw does not change events it
+      did not create.
+    </li>
+    <li>
+      <strong>Notifications and exact alarms.</strong> Used for an optional reminder before a saved
+      tournament’s entry deadline. The reminder is scheduled on the phone. There is no push server and no
+      marketing notification. If exact alarms are not allowed, the reminder uses an approximate time.
+      After a restart, the app reschedules those reminders and does no other background work for this.
+    </li>
+  </ul>
+
+  <h2>5. Network activity and third parties</h2>
+  <p>When you use <strong>live</strong> (non-demo) features, the app may:</p>
   <ul>
     <li>Load pages from USTA and Universal Tennis in an embedded browser</li>
-    <li>Send search or ranking requests from your device to those services’ APIs, using your session</li>
+    <li>Send search or ranking requests from your device to those services, using your session</li>
+    <li>On Android, send coordinates to Open-Meteo when you start a match and have allowed location</li>
+    <li>
+      On Android, request one public file from GitHub Pages at launch
+      (<code>home-message.json</code>). That request does not include
+      an account or an identifier
+    </li>
   </ul>
   <p>
-    Those requests go <strong>directly from your device</strong> to the third party. Their use of data is
-    governed by their own terms and privacy policies, not by MainDraw. You are responsible for complying
-    with those terms when using your accounts.
+    Those requests go <strong>directly from your device</strong> to the third party. USTA, Universal Tennis,
+    Open-Meteo, Apple, Google Play, Google Block Store, the phone’s speech recognizer, and GitHub Pages
+    have their own terms and privacy policies. MainDraw does not control them. You are responsible for
+    complying with USTA and Universal Tennis terms when using your accounts.
+  </p>
+  <p>
+    Requests to known analytics hosts inside USTA and UTR pages are blocked, and cookie-consent banners on
+    those pages are hidden. Login cookies for your own session are kept on the device so you can stay
+    signed in. They are not sent to a MainDraw server.
   </p>
   <p>
     <strong>Demo Mode</strong> uses an offline sample roster on your device and does not perform live
     USTA or UTR lookups.
   </p>
+  <p>On Android, app traffic uses HTTPS only.</p>
 
-  <h2>5. Subscriptions and trial</h2>
+  <h2>6. Subscriptions and trial</h2>
   <p>
-    MainDraw is free to download. Look Up is free for 30 days after your first App Store install (as
-    determined by Apple’s app transaction and/or on-device trial timing). After the trial, Look Up requires
-    an auto-renewable subscription purchased through the App Store (monthly or yearly). Browsing USTA/UTR
-    pages, bookmarks, and Demo Mode remain available without a subscription.
+    MainDraw is free to download. A new install includes a free trial of Look Up, the tournament calendar, and
+    Scorecard: 30 days on iPhone and 7 days on Android. That trial is provided by the app. It is not an introductory offer configured in the store.
+    After the trial, those features require an auto-renewable subscription. Browsing USTA and UTR pages,
+    bookmarks, UTR sign-in, and Demo Mode remain available without a subscription.
   </p>
   <p>
-    Manage or cancel subscriptions in iOS: Settings → Apple ID → Subscriptions, or
+    <strong>iPhone.</strong> Payment is through the App Store. Manage or cancel in Settings → Apple ID →
+    Subscriptions, or at
     <a href="https://apps.apple.com/account/subscriptions">apps.apple.com/account/subscriptions</a>.
+    Apple’s Licensed Application End User License Agreement applies to the iPhone app, together with this
+    privacy policy.
   </p>
-
-  <h2>6. Children’s privacy</h2>
   <p>
-    MainDraw does not knowingly collect personal information from children through a MainDraw account,
-    because no such account exists. The app may be used by parents or coaches reviewing junior tournament
-    rosters. Use of USTA and Universal Tennis by minors is subject to those services’ rules and parental
-    supervision.
+    <strong>Android.</strong> Payment is through Google Play. Manage or cancel at
+    <a href="https://play.google.com/store/account/subscriptions">play.google.com/store/account/subscriptions</a>.
+    The Android <a href="terms.html">Terms of Use</a> describe renewal and cancellation.
   </p>
 
-  <h2>7. Your choices</h2>
+  <h2>7. Children’s privacy</h2>
+  <p>
+    MainDraw is not directed at children under 13. It is aimed at parents and adult players. It does not
+    knowingly collect personal information from children through a MainDraw account, because no such
+    account exists. The app may be used by a parent or coach reviewing a junior roster or recording a
+    junior’s match. Use of USTA and Universal Tennis by minors is subject to those services’ rules and
+    parental supervision.
+  </p>
+
+  <h2>8. Your choices</h2>
   <ul>
     <li>Sign out of USTA or UTR inside the in-app browser to end those web sessions.</li>
-    <li>Delete bookmarks in the app, or delete the app to remove most local data.</li>
-    <li>Restore or manage purchases through Apple.</li>
-    <li>Contact us (below) with privacy questions.</li>
+    <li>Deny location, microphone, calendar, or notifications. The related feature is skipped.</li>
+    <li>Delete bookmarks in the app, or uninstall the app to remove on-device data.</li>
+    <li>
+      On Android, the Block Store trial timestamp can be cleared from the Google account’s backup settings.
+    </li>
+    <li>Restore or manage purchases through Apple or Google Play. Uninstalling does not cancel a subscription.</li>
+    <li>Contact us (below) with privacy questions. We do not hold a MainDraw profile to delete.</li>
   </ul>
 
-  <h2>8. Changes to this policy</h2>
+  <h2>9. Changes to this policy</h2>
   <p>
     We may update this page as the app changes. The “Last updated” date will change when we do.
   </p>
 
-  <h2>9. Contact</h2>
+  <h2>10. Contact</h2>
   <p>
     Privacy or support questions:
     <a href="mailto:taobo2000@gmail.com">taobo2000@gmail.com</a>
