@@ -32,7 +32,7 @@
 </head>
 <body>
   <h1>Privacy Policy for MainDraw</h1>
-  <p class="meta">Last updated: November 2, 2026 · iPhone and Android</p>
+  <p class="meta">Last updated: December 2, 2026 · iPhone and Android</p>
 
   <p>
     MainDraw (“we,” “our,” or “the app”) is an unofficial tool that helps you open USTA tournament
@@ -51,16 +51,18 @@
     <li>On iPhone, subscriptions and payments are handled by Apple. On Android, they are handled by Google Play.</li>
     <li>Live Look Up contacts third-party services directly from your device.</li>
     <li>Match records, notes, bookmarks, and settings stay on the device.</li>
+    <li>Fuzz, the tennis buddy on iPhone, keeps everything on the device too, including feelings check-ins. Nothing is uploaded.</li>
   </ul>
 
   <h2>2. Information MainDraw does not collect</h2>
-  <p>We do not collect, sell, or share personal information through a MainDraw-operated server because
-    MainDraw does not run such a server for this app. In particular:</p>
+  <p>We do not collect, sell, or share personal information through a MainDraw-operated server, with one
+    exception: if a parent turns on Match Meal photo scoring, a meal photo passes through a MainDraw relay
+    server (section 3) that keeps nothing. In particular:</p>
   <ul>
     <li>No MainDraw email/password account</li>
     <li>No analytics or advertising identifiers collected by us</li>
     <li>No crash-reporting SDK that uploads device data to us</li>
-    <li>No contact list, photos, or precise location</li>
+    <li>No contact list, no photo library, and no precise location. The only photos that leave the phone are the meal photos a parent chooses to score (section 3)</li>
     <li>The iPhone app does not use the microphone</li>
   </ul>
 
@@ -73,6 +75,34 @@
       We do not upload them to a MainDraw server.
     </li>
     <li>
+      <strong>Match Meal.</strong> If you set up Match Meal (Home → Tools), the app stores the player's
+      first name (optional), birth month and year, sex (optional), weight (optional), allergies and diet,
+      match times, the venue you type, which meals and bag items were checked, and the foods in meals you
+      score (kept 60 days). When a meal was scored from a photo, the cleaned photo (faces blurred, no
+      location) is kept with it for the same 60 days, in the app's private storage on this phone; it is
+      not included in iCloud Backup. This is used only to plan meal times and portion sizes and to score meals. It
+      stays on this device and is not uploaded, with the exceptions described below (venue weather, barcodes,
+      photo scoring). On iPhone it is kept in the app's preferences, which iCloud Backup may copy to your
+      iCloud account; on Android backups are off. Settings → Delete all Match Meal data removes it,
+      together with the reminders, the meal photos and any photo still waiting to be sent. Deleting one
+      scored meal deletes its photo. Portions, tips and scores are
+      estimates, not medical advice.
+    </li>
+    <li>
+      <strong>Match Meal photo scoring (optional).</strong> Only after a parent agrees on the consent screen.
+      When you score a meal from a photo, the app first shrinks the photo, blurs faces and removes its
+      location and camera details, then sends it through MainDraw's relay server to Anthropic's Claude API,
+      which returns the list of foods and portions. The cleaned photo stays on your phone with the scored
+      meal (see above). MainDraw's server does not store the photo or the answer;
+      it keeps only numbers for the daily limit (counts per install, never a photo or an answer). Anthropic
+      processes the photo under its commercial terms; by default it does not keep API inputs and outputs and
+      does not use them to train models, but it may keep content that its safety systems flag, for up to two
+      years. No name, age, weight or allergy is sent. The app looks for faces and blurs them; the check can
+      miss a face. With no signal, the cleaned photo waits on the phone for up to two days, then is sent or
+      deleted. Typing a meal instead never sends anything. You can stop photo scoring in Match Meal
+      Settings, which also deletes any photo still waiting.
+    </li>
+    <li>
       <strong>Bookmarks, match records, and preferences.</strong> Tournament bookmarks, scorecards, notes,
       the first-launch disclaimer acknowledgment, and similar settings are stored locally.
     </li>
@@ -81,7 +111,7 @@
       and/or derived from Apple’s App Transaction so reinstalling does not always reset the trial.
     </li>
     <li>
-      <strong>Trial timing on Android.</strong> The 7-day trial start is one timestamp saved with Google
+      <strong>Trial timing on Android.</strong> The 30-day trial start is one timestamp saved with Google
       Block Store, tied to the Google account on the phone, so reinstalling does not always reset the trial.
       It is not a name, a cookie, or a match record. A different Google account on the same phone gets its
       own trial start.
@@ -96,6 +126,50 @@
       the last export, per player, on the device. Later updates look only for events MainDraw wrote.
       MainDraw does not upload calendar data. Sharing a <code>.ics</code> file writes a temporary file on
       the device until sharing finishes. On iPhone, that temporary file is used by the share sheet.
+    </li>
+    <li>
+      <strong>Tournament history.</strong> When you open a player’s USTA schedule while signed in, MainDraw
+      reads that player’s upcoming and completed tournament entries from your own USTA session and keeps a
+      list on the device: the player’s name as USTA shows it, each tournament’s name, dates, place, and
+      entry status (for example registered or withdrawn). It also reads that player’s match results from the
+      same USTA account page: the event, the round, win or loss and the score of each match. Opponents’ and
+      partners’ names are not kept. The list stays on the device and is not uploaded.
+      Uninstalling the app removes it.
+    </li>
+    <li>
+      <strong>Tennis Recap.</strong> Tennis Recap (Home → Tools) turns the matches in Scorecard and the
+      tournament history above into a summary and a picture you can share. It is worked out on the device.
+      The picture shows the player’s first name or initials, the numbers on it, the names of cities played in (a parent can turn these off), and a photo only if
+      someone adds one in the card options. The photo is kept in memory while the page is open; MainDraw
+      does not save or upload it. The picture leaves the device only when you send it from the share sheet.
+    </li>
+    <li>
+      <strong>Fuzz (iPhone and Android).</strong> Fuzz is a tennis buddy a child uses with a parent. It stores, on the
+      device only: the pet's name and look, which Scorecard player profiles it belongs to, growth records
+      for matches and reflections, the child's answers to Fuzz's reflection questions, highlights the child
+      writes, match days, the cue card, practice logs (which kinds of practice were done on which day, kept 90 days), weekly goals, which Gear items a parent gave to the child (so Fuzz can mention when a racket, shoes or grip are worth a look), strength levels, which clothes Fuzz is wearing and which Face &amp; glam colours it has, how the child arranged Fuzz&rsquo;s room, the serve ritual the child built in a mini-game (bounces, breaths, a word, a small move), how many mini-games were played and on which days (never scores; the end-of-round tap breakdown is shown once and not kept; reference links in a game's grown-ups panel open in the browser only after the parent check, and nothing is sent with them), the optional match-spirit self-check (which of three kind actions the child ticked), and settings. The home-screen Fuzz widget shows only the pet, its name and its growth bar; on iPhone it reads the same data on the device through an App Group, and on Android from the app's own storage (no network either way). The "Fuzz only on this phone" switch is stored on the device only and is not part of the Fuzz backup file. Optional feelings check-ins store only the feeling,
+      how strong it was, and the time; they are kept for 90 days and then deleted. The feeling picked in a match reflection is cleared after the same 90 days (the rest of the reflection stays). Fuzz also counts how often
+      its features are used. None of this is uploaded or analyzed, and there is no AI chat. A parent can
+      copy or share the usage counts from Fuzz settings; they never leave the device otherwise. Like other
+      app data, on iPhone it is included in the iPhone's own backup. On Android, MainDraw turns off cloud backup and device-to-device transfer, so Fuzz does not move to a new phone by itself. To move it, a parent can export a Fuzz backup file in Fuzz settings (behind the parent check) and import it on the other phone, iPhone or Android. The file holds the Fuzz data above, including check-ins and reflections, and the names of the Scorecard players the Fuzz belongs to; it is saved only where the parent chooses, and MainDraw does not send it anywhere. A parent can see this week's practice and weekly mood totals (never single check-ins; a week with fewer than three check-ins shows no feelings) in a diary behind the parent check. For matches the child looked back on that week, the diary also shows what the child picked as what they did and what they are happiest about, and the match notes, but never how they felt about a single match; the child is told this on the look-back screen. If the child checks in as very sad several times, the diary shows the parent a gentle note to check in with the child. The child is told both on the check-in screen. Face &amp; glam's "Save photo" saves a picture of Fuzz (no picture of the child) to the device's photo library and nowhere else. A parent can delete a Fuzz and its data in Fuzz
+      settings, behind a parent check.
+    </li>
+    <li>
+      <strong>Fuzz visits (off until a parent turns them on).</strong> When two children meet in person, each can show a
+      Fuzz code on screen and scan the other's with the camera. The code holds only the Fuzz's name, how it looks
+      (stage, colour, clothes, Face &amp; glam, background) and a random code number; no player name, matches, dates or
+      location. A scanned friend's Fuzz name and look are kept in the friends book on this device only (and inside a Fuzz
+      backup file if a parent exports one). Nothing is sent over the internet; there is no account, chat or friend list on
+      any server. The code is meant to be seen, so a photo of it shows only that name and look; a parent can make a new
+      code in Fuzz settings, and can turn visits off at any time (the friends book stays until the child removes a
+      friend). On iPhone the camera is used only while the scanner is open; on Android scanning uses Google Play
+      services' code scanner, which gives MainDraw only the scanned text, not the camera picture.
+      Fuzz share cards (behind the parent check) make a picture of Fuzz with fixed words such as &ldquo;Good luck
+      today!&rdquo;; it is sent only where the parent chooses in the system share sheet and holds no player name or results.
+    </li>
+    <li>
+      <strong>Fuzz reminders (iPhone and Android).</strong> If a parent turns them on, match-day reminders are local
+      notifications scheduled on the device (Android asks for notification permission on Android 13 and later). They never mention feelings.
     </li>
   </ul>
   <p class="note">
@@ -145,9 +219,27 @@
     <li>Send search or ranking requests from your device to those services, using your session</li>
     <li>On Android, send coordinates to Open-Meteo when you start a match and have allowed location</li>
     <li>
-      On Android, request one public file from GitHub Pages at launch
-      (<code>home-message.json</code>). That request does not include
-      an account or an identifier
+      In Match Meal, when you enter a venue address, city or ZIP: send that text to the phone's geocoder
+      (Apple on iPhone, Google on Android) to find the place, then send the place's latitude and longitude
+      and the match date to <code>api.open-meteo.com</code> for the forecast at match time. No player
+      information (name, age, sex, weight, allergies) is included, and the phone's own location is not used
+    </li>
+    <li>
+      In Match Meal, when you scan or type a barcode: send only the barcode number to Open Food Facts
+      (<code>world.openfoodfacts.org</code>), a public food database, to read the product's label values. The
+      product found is kept on this phone. Reading a restaurant menu happens on the phone; the menu photo is
+      not sent anywhere. A share card is made on the phone from illustrations only (no photo, no name, no
+      numbers) and goes only where you choose to share it
+    </li>
+    <li>
+      In Match Meal photo scoring, after a parent agrees: send the cleaned meal photo (faces blurred, no
+      location data), a random install id, the consent version, an app-integrity token and the store's
+      subscription proof to MainDraw's relay server, which forwards only the photo to Anthropic
+    </li>
+    <li>
+      On iPhone and Android, request one public file from GitHub Pages at launch and on the Home
+      screen (<code>home-message.json</code>), and, when the notice has a picture, that picture from
+      the same site. These requests do not include an account or an identifier
     </li>
   </ul>
   <p>
@@ -170,7 +262,7 @@
   <h2>6. Subscriptions and trial</h2>
   <p>
     MainDraw is free to download. A new install includes a free trial of Look Up, the tournament calendar, and
-    Scorecard: 30 days on iPhone and 7 days on Android. That trial is provided by the app. It is not an introductory offer configured in the store.
+    Scorecard: 30 days on iPhone and Android. That trial is provided by the app. It is not an introductory offer configured in the store.
     After the trial, those features require an auto-renewable subscription. Browsing USTA and UTR pages,
     bookmarks, UTR sign-in, and Demo Mode remain available without a subscription.
   </p>
@@ -188,12 +280,23 @@
   </p>
 
   <h2>7. Children’s privacy</h2>
+  <!-- DRAFT for Fuzz: have a lawyer review this section (COPPA and similar laws) before release. -->
   <p>
-    MainDraw is not directed at children under 13. It is aimed at parents and adult players. It does not
-    knowingly collect personal information from children through a MainDraw account, because no such
-    account exists. The app may be used by a parent or coach reviewing a junior roster or recording a
-    junior’s match. Use of USTA and Universal Tennis by minors is subject to those services’ rules and
-    parental supervision.
+    MainDraw is aimed at parents, coaches and players. Fuzz, on iPhone, is meant for junior players aged
+    about 10 to 18, used together with a parent on the parent’s device. MainDraw does not collect personal
+    information from children: there is no MainDraw account, and nothing a child enters in Fuzz (names,
+    reflections, highlights, practice logs, feelings check-ins) leaves the device. Parent settings, deleting a Fuzz, and
+    the subscription screen sit behind a parent check. Fuzz is not a therapist and gives no medical or
+    mental health advice. Use of USTA and
+    Universal Tennis by minors is subject to those services’ rules and parental supervision.
+  </p>
+  <p>
+    Match Meal stores information about a junior player (see section 3) <strong>on the device</strong>.
+    It is meant to be set up by a parent. On a parent's phone, the player sees a locked Player view and
+    leaving it needs the phone's Face ID, fingerprint or passcode; agreeing to photo scoring needs it too.
+    Players 13 and older may use it on their own phone. Nothing that names or describes the player (name,
+    age, weight, allergies) is sent to MainDraw or to any third party; the only things that leave the phone
+    are the venue address (for weather), a barcode number, and a meal photo after a parent agrees.
   </p>
 
   <h2>8. Your choices</h2>
@@ -201,6 +304,7 @@
     <li>Sign out of USTA or UTR inside the in-app browser to end those web sessions.</li>
     <li>Deny location, microphone, calendar, or notifications. The related feature is skipped.</li>
     <li>Delete bookmarks in the app, or uninstall the app to remove on-device data.</li>
+    <li>Delete a Fuzz and all its data in Fuzz settings (parent check required), or hide the Fuzz tab.</li>
     <li>
       On Android, the Block Store trial timestamp can be cleared from the Google account’s backup settings.
     </li>
