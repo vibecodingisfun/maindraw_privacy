@@ -246,7 +246,7 @@
       When you use <strong>Send feedback</strong> and press Send: send your message, the reply email
       address if you typed one, and one line with the app version, system version and phone model to
       MainDraw's feedback server at <code>tennisintelligence.org</code> (run on Cloudflare), which emails it to
-      us. Nothing is sent until you press Send
+      our inbox (Gmail). Nothing is sent until you press Send
     </li>
   </ul>
   <p>
@@ -266,10 +266,12 @@
   </p>
   <p>
     <strong>Feedback.</strong> Messages sent with Send feedback are stored on the feedback server and
-    emailed to us so we can read and answer them. The reply email is optional; leave it empty if you don't
-    want an answer. To limit abuse, the server keeps a scrambled (hashed) form of the network address for two
-    hours, then erases it. Messages are deleted after 12 months, or sooner if you ask. If Send feedback cannot
-    reach the server, the app offers to open your mail app instead.
+    emailed to our inbox (Gmail, run by Google) so we can read and answer them. The reply email is optional;
+    leave it empty if you don't want an answer. On the server, the reply email is erased after 30 days and the
+    message after 12 months; we delete the copies in our inbox when they are no longer needed, and both at
+    once if you ask. To limit abuse, the server keeps a scrambled (hashed) form of the network address, with a
+    key that changes every day, for about two hours, then erases it. If Send feedback cannot reach the server,
+    the app offers to open your mail app instead.
   </p>
   <p>On Android, app traffic uses HTTPS only.</p>
 
@@ -314,7 +316,8 @@
   </p>
   <p>
     Send feedback asks players under 13 to have a parent add the reply email. If we learn that a child
-    under 13 sent us an email address or other personal information in feedback, we delete it.
+    under 13 sent us an email address or other personal information in feedback, we use it at most to answer
+    once and then delete it.
   </p>
 
   <h2>8. Your choices</h2>
